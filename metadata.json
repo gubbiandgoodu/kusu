@@ -1,0 +1,6 @@
+{
+  "name": "Kusu",
+  "description": "Offline-first personal baby tracker and family memories journal for growth, health, vaccinations, daily care, private camera gallery, notes, and milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
